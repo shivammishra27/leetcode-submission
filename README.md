@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/shivammishra27/leetcode-submission/tree/master/0053-maximum-subarray) |
 | [0217-contains-duplicate](https://github.com/shivammishra27/leetcode-submission/tree/master/0217-contains-duplicate) |
 | [3731-find-missing-elements](https://github.com/shivammishra27/leetcode-submission/tree/master/3731-find-missing-elements) |
 ## Hash Table
@@ -27,4 +28,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/shivammishra27/leetcode-submission/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shivammishra27/leetcode-submission/tree/master/0242-valid-anagram) |
 | [3731-find-missing-elements](https://github.com/shivammishra27/leetcode-submission/tree/master/3731-find-missing-elements) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/shivammishra27/leetcode-submission/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/shivammishra27/leetcode-submission/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
